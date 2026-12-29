@@ -8,6 +8,9 @@ Top-down combat racer with eight power-ups. Third build: 13 events, nine circuit
 
 **Play it:** https://pocket-powerup-racer-5.vercel.app
 
+
+![pocket-powerup-racer-5 Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Car classes and health** — vehicles span Class C through
